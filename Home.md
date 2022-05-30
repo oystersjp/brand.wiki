@@ -1,6 +1,6 @@
 # 背景
 
-https://oystersjp.github.io/ を作り込むにあたり必要性が高まったため
+https://oystersjp.github.io/ を作り込むにあたり必要性が高まったため有志で作成しました。
 
 > ロゴがほしい  
 > https://github.com/oystersjp/oystersjp.github.io/issues/53
